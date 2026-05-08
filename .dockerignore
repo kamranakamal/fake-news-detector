@@ -36,5 +36,11 @@ README.md
 **/preprocessor.pkl
 **/logistic_model.pkl
 readme.md
+data/*.csv
+data/
+utils/data_preprocessor.py
+utils/model_trainer.py
+notebooks/
+
 
 
