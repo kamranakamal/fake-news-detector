@@ -3,12 +3,5 @@ __pycache__/
 .venv/
 .env
 
-# Model artifacts
-artifacts/svc_model.pkl
-artifacts/preprocessor.pkl
-artifacts/logistic_model.pkl
 
-# Data files (large CSVs)
-data/*.csv
-*.csv
 
