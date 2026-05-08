@@ -1,5 +1,12 @@
-*pycache*
-.venv
+__pycache__/
+*.pyc
+.venv/
+.env
+
+# Model artifacts
 artifacts/svc_model.pkl
 artifacts/preprocessor.pkl
 artifacts/logistic_model.pkl
+
+# Data files (large CSVs)
+data/*.csv
