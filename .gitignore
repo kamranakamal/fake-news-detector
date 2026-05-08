@@ -1,5 +1,5 @@
 *pycache*
 .venv
-svc_model.pkl
-preprocessor.pkl
-logistic_model.pkl
+artifacts/svc_model.pkl
+artifacts/preprocessor.pkl
+artifacts/logistic_model.pkl
