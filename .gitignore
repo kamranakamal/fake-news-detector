@@ -1,2 +1,5 @@
 *pycache*
 .venv
+svc_model.pkl
+preprocessor.pkl
+logistic_model.pkl
