@@ -10,3 +10,5 @@ artifacts/logistic_model.pkl
 
 # Data files (large CSVs)
 data/*.csv
+*.csv
+
